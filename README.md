@@ -1,52 +1,52 @@
 # 📚 PyLibrary
 
-A simple library management system developed with Python.
+Um sistema simples de gerenciamento de biblioteca desenvolvido em **Python**.
 
-This project was created to practice backend fundamentals, data structures, and CRUD operations. The idea was to build a system where users can manage books through an interactive menu.
-
----
-
-## 💡 About the Project
-
-PyLibrary is a beginner-friendly backend project that simulates a digital library.
-
-The system allows users to register multiple books, view the available books, search for specific titles, update information, and remove books when necessary.
-
-Through this project, I practiced important Python concepts such as functions, lists, dictionaries, loops, conditional statements, and user input validation.
+Este projeto foi criado para praticar fundamentos de desenvolvimento back-end, estruturas de dados e operações CRUD. A ideia foi desenvolver um sistema onde o usuário possa gerenciar livros por meio de um menu interativo.
 
 ---
 
-## 🚀 Features
+## 💡 Sobre o Projeto
 
-- 📖 Add multiple books to the library
-- 📚 Display all registered books
-- 🔎 Search books by title
-- ✏️ Update book information
-- 🗑️ Remove books from the system
-- 📋 Interactive menu navigation
+O **PyLibrary** é um projeto back-end desenvolvido para praticar conceitos básicos de programação e simular o funcionamento de uma biblioteca digital.
 
----
+O sistema permite cadastrar vários livros, visualizar os livros registrados, pesquisar títulos específicos, atualizar informações e remover livros quando necessário.
 
-## 🛠️ Technologies Used
-
-- Python
+Durante o desenvolvimento, pratiquei conceitos importantes de Python, como funções, listas, dicionários, estruturas de repetição, estruturas condicionais e validação de dados inseridos pelo usuário.
 
 ---
 
-## 📚 Concepts Practiced
+## 🚀 Funcionalidades
 
-- Lists and dictionaries
-- Functions (`def`)
-- Loops (`while` and `for`)
-- Conditional statements (`if`, `elif`, `else`)
-- Data organization
-- CRUD operations
-- User input validation
+* 📖 Cadastrar vários livros na biblioteca
+* 📚 Exibir todos os livros cadastrados
+* 🔎 Pesquisar livros pelo título
+* ✏️ Atualizar informações dos livros
+* 🗑️ Remover livros do sistema
+* 📋 Navegação por menu interativo
 
 ---
 
-## 🎯 Project Goal
+## 🛠️ Tecnologias Utilizadas
 
-The goal of this project was to improve my Python skills and understand the basic logic behind backend systems, focusing on how data can be created, stored, accessed, updated, and removed.
+* Python
 
-This is one of my first backend projects, and it represents my progress while learning programming and software development.
+---
+
+## 📚 Conceitos Praticados
+
+* Listas e dicionários
+* Funções (`def`)
+* Estruturas de repetição (`while` e `for`)
+* Estruturas condicionais (`if`, `elif`, `else`)
+* Organização de dados
+* Operações CRUD
+* Validação de dados de entrada
+
+---
+
+## 🎯 Objetivo do Projeto
+
+O objetivo deste projeto foi aprimorar meus conhecimentos em **Python** e compreender a lógica básica por trás de sistemas back-end, praticando como os dados podem ser criados, armazenados, consultados, atualizados e removidos.
+
+Este é um dos meus primeiros projetos voltados ao desenvolvimento back-end e representa parte da minha evolução durante o aprendizado de programação e desenvolvimento de software.
