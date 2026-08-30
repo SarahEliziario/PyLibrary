@@ -1,4 +1,4 @@
-# 📚 PyLibrary
+# 📚 Biblioteca
 
 Um sistema simples de gerenciamento de biblioteca desenvolvido em **Python**.
 
